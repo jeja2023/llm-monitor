@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-jose[cryptography]
+passlib
+bcrypt==3.2.0
+python-multipart
+reportlab
+nvidia-ml-py
+websockets
+websocket-client
+psutil

@@ -1,0 +1,63 @@
+/* Existing content */
+.exp-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.del-btn {
+    opacity: 0;
+    color: var(--text-dim);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.nav-item:hover .del-btn {
+    opacity: 1;
+}
+
+.del-btn:hover {
+    color: var(--loss-color);
+    transform: scale(1.1);
+}
+
+.toast-notification {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    color: #fff;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    font-size: 0.9rem;
+    animation: slideIn 0.3s ease-out;
+}
+
+.toast-notification.success {
+    background: var(--gpu-color);
+    color: #000;
+    font-weight: 600;
+}
+
+.toast-notification.info {
+    background: var(--accent-color);
+    color: #000;
+    font-weight: 600;
+}
+
+.toast-notification.error {
+    background: var(--loss-color);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

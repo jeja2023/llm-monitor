@@ -1,0 +1,121 @@
+/* Timeline Tabs 样式重构 */
+.timeline-header {
+    display: flex;
+    background: var(--bg-panel);
+    border-bottom: 1px solid var(--border);
+}
+
+.t-tab {
+    flex: 1;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-dim);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.t-tab:hover {
+    color: var(--text-main);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.t-tab.active {
+    color: var(--accent-color);
+    border-bottom-color: var(--accent-color);
+}
+
+.timeline-body {
+    flex: 1;
+    overflow-y: auto;
+    position: relative;
+    /* 确保可以滚动 */
+    height: 0;
+    min-height: 380px;
+}
+
+.stream-container {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* 样本流样式 */
+.sample-item {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    border-left: 3px solid var(--accent-color);
+}
+
+.s-meta {
+    font-size: 0.65rem;
+    color: var(--text-dim);
+    margin-bottom: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+}
+
+.s-content {
+    font-size: 0.7rem;
+    line-height: 1.4;
+}
+
+.s-content .prompt {
+    color: #fff;
+    margin-bottom: 6px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.s-content .output {
+    color: #c9d1d9;
+    padding-left: 12px;
+    border-left: 2px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 系统事件流优化样式 */
+.event-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.event-item:last-child {
+    border-bottom: none;
+}
+
+.e-time {
+    font-size: 0.65rem;
+    color: var(--text-dim);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.e-msg {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--text-main);
+    text-align: right;
+    flex: 1;
+    padding-left: 16px;
+}
+
+/* 覆盖 .timeline-card 确保高度撑满 */
+.timeline-card {
+    height: 100%;
+    min-height: 400px;
+    /* 保证最小高度 */
+    display: flex;
+    flex-direction: column;
+}

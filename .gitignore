@@ -1,0 +1,54 @@
+# General
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Venv / Virtual Environments
+.venv/
+venv/
+env/
+.env/
+.venv_monitor/
+
+# Data and Artifacts (Local Databases & Logs)
+experiments_db.json
+users.db
+*.log
+outputs/
+.last_install
+
+# Frontend (Node.js)
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+dist/
+build/
+.eslintcache
+
+# Large Model Files (Avoid uploading large blobs)
+models/*
+!models/.gitkeep
+datasets/*
+!datasets/.gitkeep
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AI Agent (Share workflows and skill definitions, ignore local state)
+.agent/*
+!.agent/README.md
+!.agent/skills/
+!.agent/workflows/
+.agent/knowledge/
+.agent/brain/
+.agent/memory/
+
+# Windows
+Thumbs.db
+Desktop.ini
